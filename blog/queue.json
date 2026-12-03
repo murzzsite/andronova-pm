@@ -1,15 +1,15 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "permanentnyj-makiyazh-gub-mytishchi",
       "title": "Перманентный макияж губ в Мытищах: кому подходит, как выбирают оттенок и что спросить у мастера",
+      "url": "https://kosmetic.pro/blog/permanentnyj-makiyazh-gub-mytishchi/",
       "date": "2026-12-03"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "permanentnyj-makiyazh-brovej-mytishchi-cena",
       "title": "Сколько стоит перманентный макияж бровей в Мытищах и из чего складывается цена",
