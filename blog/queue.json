@@ -1,17 +1,14 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-08",
-  "awaiting": [
+  "updated": "2026-12-09",
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "korrekciya-i-obnovlenie-permanentnogo-makiyazha",
-      "path": "articles/korrekciya-i-obnovlenie-permanentnogo-makiyazha.md",
       "title": "Коррекция перманентного макияжа и обновление через год: когда нужны и сколько стоят",
-      "description": "Коррекция перманентного макияжа в Мытищах: когда на неё идти, сколько она стоит, чем отличается от обновления через 1–1,5 года и что спросить.",
-      "reading_time": "3 мин чтения",
-      "preview_url": "https://kosmetic.pro/blog/preview/8f93e9235ce9/korrekciya-i-obnovlenie-permanentnogo-makiyazha/"
+      "date": "2026-12-10"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "permanentnyj-makiyazh-gub-mytishchi",
