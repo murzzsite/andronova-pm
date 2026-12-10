@@ -1,15 +1,15 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "korrekciya-i-obnovlenie-permanentnogo-makiyazha",
       "title": "Коррекция перманентного макияжа и обновление через год: когда нужны и сколько стоят",
+      "url": "https://kosmetic.pro/blog/korrekciya-i-obnovlenie-permanentnogo-makiyazha/",
       "date": "2026-12-10"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "permanentnyj-makiyazh-gub-mytishchi",
       "title": "Перманентный макияж губ в Мытищах: кому подходит, как выбирают оттенок и что спросить у мастера",
