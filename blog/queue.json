@@ -1,7 +1,32 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-13",
-  "awaiting": [],
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "kak-vybrat-mastera-permanentnogo-makiyazha",
+      "path": "articles/kak-vybrat-mastera-permanentnogo-makiyazha.md",
+      "title": "Как выбрать мастера перманентного макияжа и не переживать за результат",
+      "description": "На что смотреть при выборе мастера перманентного макияжа в Мытищах: работы после заживления, консультация, материалы, отзывы и условия коррекции.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://kosmetic.pro/blog/preview/49b72fb77251/kak-vybrat-mastera-permanentnogo-makiyazha/"
+    },
+    {
+      "slug": "permanentnyj-makiyazh-dlya-teh-kto-toropitsya",
+      "path": "articles/permanentnyj-makiyazh-dlya-teh-kto-toropitsya.md",
+      "title": "Стоит ли делать перманентный макияж, если устали краситься каждое утро",
+      "description": "Кому перманентный макияж экономит время по утрам, какие зоны выбрать первыми, сколько это стоит и когда лучше оставить обычную косметику.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://kosmetic.pro/blog/preview/b494d9c6fc68/permanentnyj-makiyazh-dlya-teh-kto-toropitsya/"
+    },
+    {
+      "slug": "redkie-i-asimmetrichnye-brovi",
+      "path": "articles/redkie-i-asimmetrichnye-brovi.md",
+      "title": "Редкие и асимметричные брови: что может исправить перманентный макияж",
+      "description": "Как перманентный макияж бровей помогает при редких светлых волосках и асимметрии, как выбирают форму и что обсудить на бесплатной консультации.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://kosmetic.pro/blog/preview/81f885c767bd/redkie-i-asimmetrichnye-brovi/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
