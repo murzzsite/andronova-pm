@@ -1,13 +1,8 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kak-vybrat-mastera-permanentnogo-makiyazha",
-      "title": "Как выбрать мастера перманентного макияжа и не переживать за результат",
-      "date": "2026-12-17"
-    },
     {
       "slug": "permanentnyj-makiyazh-dlya-teh-kto-toropitsya",
       "title": "Стоит ли делать перманентный макияж, если устали краситься каждое утро",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kak-vybrat-mastera-permanentnogo-makiyazha",
+      "title": "Как выбрать мастера перманентного макияжа и не переживать за результат",
+      "url": "https://kosmetic.pro/blog/kak-vybrat-mastera-permanentnogo-makiyazha/",
+      "date": "2026-12-17"
+    },
     {
       "slug": "korrekciya-i-obnovlenie-permanentnogo-makiyazha",
       "title": "Коррекция перманентного макияжа и обновление через год: когда нужны и сколько стоят",
