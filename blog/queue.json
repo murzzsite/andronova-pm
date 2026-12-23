@@ -1,7 +1,16 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-22",
-  "awaiting": [],
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "kak-podgotovit-referensy-permanent",
+      "path": "articles/kak-podgotovit-referensy-permanent.md",
+      "title": "Как подготовить референсы перед перманентным макияжем",
+      "description": "Что обсудить с мастером до процедуры: форма, привычный макияж, оттенок и желаемая выразительность.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://kosmetic.pro/blog/preview/2c9f292416c5/kak-podgotovit-referensy-permanent/"
+    }
+  ],
   "scheduled": [
     {
       "slug": "permanentnyj-makiyazh-dlya-teh-kto-toropitsya",
