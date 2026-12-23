@@ -292,15 +292,4 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/XS3CHUYDMR'
       if (pick && comment && !comment.value) comment.value = pick;
     });
   }
-  // Yandex Metrika: loads only after the cookie notice is accepted
-  const YM_ID = 114233206;
-  const loadMetrika = () => {
-    if (window.__ymLoaded) return; window.__ymLoaded = true;
-    (function (m, e, t, r, i, k, a) { m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); }; m[i].l = 1 * new Date(); k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a); })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
-    ym(YM_ID, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true });
-  };
-  // cookie notice
-  const cookie = document.getElementById('cookie');
-  try { if (localStorage.getItem('cookieOk')) loadMetrika(); else if (cookie) cookie.hidden = false; } catch (e) { if (cookie) cookie.hidden = false; }
-  document.getElementById('cookieOk')?.addEventListener('click', () => { cookie.hidden = true; try { localStorage.setItem('cookieOk', '1'); } catch (e) {} loadMetrika(); });
 })();
