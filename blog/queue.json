@@ -1,20 +1,21 @@
 {
   "site": "https://kosmetic.pro",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "kak-podgotovit-referensy-permanent",
       "title": "Как подготовить референсы перед перманентным макияжем",
       "date": "2027-01-07"
-    },
-    {
-      "slug": "redkie-i-asimmetrichnye-brovi",
-      "title": "Редкие и асимметричные брови: что может исправить перманентный макияж",
-      "date": "2026-12-31"
     }
   ],
   "published": [
+    {
+      "slug": "redkie-i-asimmetrichnye-brovi",
+      "title": "Редкие и асимметричные брови: что может исправить перманентный макияж",
+      "url": "https://kosmetic.pro/blog/redkie-i-asimmetrichnye-brovi/",
+      "date": "2026-12-31"
+    },
     {
       "slug": "permanentnyj-makiyazh-dlya-teh-kto-toropitsya",
       "title": "Стоит ли делать перманентный макияж, если устали краситься каждое утро",
