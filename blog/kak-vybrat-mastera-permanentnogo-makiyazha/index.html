@@ -21,7 +21,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/blog/blog.css">
-<link rel="stylesheet" href="/blog/blog.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Как выбрать мастера перманентного макияжа и не переживать за результат","description":"На что смотреть при выборе мастера перманентного макияжа в Мытищах: работы после заживления, консультация, материалы, отзывы и условия коррекции.","inLanguage":"ru","datePublished":"2026-12-17","dateModified":"2026-12-17","mainEntityOfPage":"https://kosmetic.pro/blog/kak-vybrat-mastera-permanentnogo-makiyazha/","author":{"@type":"Person","name":"Елена Андронова"},"publisher":{"@type":"Organization","name":"Елена Андронова","url":"https://kosmetic.pro/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://kosmetic.pro/"},{"@type":"ListItem","position":2,"name":"Блог","item":"https://kosmetic.pro/blog/"},{"@type":"ListItem","position":3,"name":"Как выбрать мастера перманентного макияжа и не переживать за результат","item":"https://kosmetic.pro/blog/kak-vybrat-mastera-permanentnogo-makiyazha/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему цена у мастеров различается?","acceptedAnswer":{"@type":"Answer","text":"На неё влияют опыт, материалы и то, что входит в услугу: подбор формы, коррекция, условия гарантии. Сравнивать стоит полный набор, а не только первую сумму."}},{"@type":"Question","name":"Что спросить на консультации?","acceptedAnswer":{"@type":"Answer","text":"Как подбирают форму и цвет, когда и за сколько делают коррекцию, что будет, если результат не устроит, и когда процедуру лучше отложить."}}]}</script>
@@ -128,7 +127,35 @@
 </article></div></section>
 </main>
 <footer class="letter__sign"><strong>Людмила</strong><br>отзыв на Яндекс Картах</footer>
-<script src="/script.js" defer></script>
+<script>
+(() => {
+  const year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+  const bar = document.getElementById('header');
+  const menu = document.getElementById('nav');
+  const toggle = document.getElementById('burger');
+  if (!bar || !menu || !toggle) return;
+  toggle.setAttribute('aria-controls', menu.id);
+  const reflectScroll = () => bar.classList.toggle('scrolled', window.scrollY > 8 || menu.classList.contains('is-open'));
+  function setOpen(open) {
+    menu.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.classList.toggle('is-open', open);
+    reflectScroll();
+  }
+  toggle.addEventListener('click', () => setOpen(!menu.classList.contains('is-open')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('is-open')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  window.addEventListener('scroll', reflectScroll, {passive:true});
+  window.addEventListener('pageshow', () => setOpen(false));
+  setOpen(false);
+})();
+</script>
 <script src="/analytics-consent.js" defer data-metrika data-hit></script>
 </body>
 </html>
