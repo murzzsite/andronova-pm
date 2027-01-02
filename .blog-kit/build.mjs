@@ -261,7 +261,16 @@ function renderArticle(a, { preview = false } = {}) {
   const related = published.filter(x => x.slug !== a.slug).sort((x, y) => (y.fm.category === a.fm.category) - (x.fm.category === a.fm.category) || y.date.localeCompare(x.date)).slice(0, 3);
   const faq = Array.isArray(a.fm.faq) ? a.fm.faq.filter(f => f.q && f.a) : [];
   const img = a.fm.image ? (/^https?:/.test(a.fm.image) ? a.fm.image : SITE + '/' + a.fm.image.replace(/^\//, '')) : '';
-  const shareImage = img || (!preview && a.slug === 'redkie-i-asimmetrichnye-brovi' ? SITE + '/images/blog-covers/share-946e2c87a499.png' : '');
+  const photosBySlug = {
+    "permanentnyj-makiyazh-dlya-teh-kto-toropitsya": "/img/elena-studio.jpg",
+    "kak-vybrat-mastera-permanentnogo-makiyazha": "/img/elena-cup.jpg",
+    "korrekciya-i-obnovlenie-permanentnogo-makiyazha": "/img/elena-work.jpg",
+    "permanentnyj-makiyazh-gub-mytishchi": "/img/work-lips.jpg",
+    "permanentnyj-makiyazh-brovej-mytishchi-cena": "/img/brows-after.jpg",
+    "mezhresnichka-ili-strelka-kak-vybrat": "/img/eye-arrow.jpg"
+  };
+  const localPhoto = Object.hasOwn(photosBySlug, a.slug) ? photosBySlug[a.slug] : "";
+  const shareImage = img || (!preview && a.slug === 'redkie-i-asimmetrichnye-brovi' ? SITE + '/images/blog-covers/share-946e2c87a499.png' : '') || (!preview && localPhoto ? SITE + localPhoto : "");
   const jsonld = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: h1, description: a.fm.description, inLanguage: 'ru', datePublished: a.date, dateModified: a.fm.updated || a.date, mainEntityOfPage: url, ...(shareImage ? { image: shareImage } : {}), author: { '@type': CFG.author?.type || 'Person', name: a.fm.author || authorName }, publisher: { '@type': 'Organization', name: CFG.siteName, url: SITE + '/' } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Главная', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Блог', item: SITE + '/blog/' }, { '@type': 'ListItem', position: 3, name: h1, item: url } ] },
